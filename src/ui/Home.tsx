@@ -46,7 +46,7 @@ export function Home() {
   const kill = async (d: Doc) => { await removeDoc(d.id); await load(); toast(`«${d.name}» borrada`, () => { void putDoc(d).then(load) }) }
 
   return <div className="inicio" onDragOver={e => { e.preventDefault(); setOver(true) }} onDragLeave={e => { if (!e.relatedTarget) setOver(false) }} onDrop={e => { e.preventDefault(); setOver(false); void read(e.dataTransfer.files[0]) }}>
-    <header><span className="marca"><img src="./icono.svg" alt="" width={30} height={30} />Bastidor</span><button className="btn" onClick={() => back.current!.click()}><FolderOpen size={18} />Abrir una copia</button><input ref={back} hidden type="file" accept=".json,application/json" onChange={e => { void restore(e.target.files?.[0]); e.target.value = '' }} /></header>
+    <header><span className="marca"><img src="./icono.svg" alt="" width={30} height={30} />Atril</span><button className="btn" onClick={() => back.current!.click()}><FolderOpen size={18} />Abrir una copia</button><input ref={back} hidden type="file" accept=".json,application/json" onChange={e => { void restore(e.target.files?.[0]); e.target.value = '' }} /></header>
     <main>
       <section className="nueva">
         <div className="pide">

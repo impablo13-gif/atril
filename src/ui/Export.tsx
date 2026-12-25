@@ -32,6 +32,6 @@ export function Export({ doc, onClose }: { doc: Doc; onClose(): void }) {
     {error && <p className="aviso" role="alert">{error}</p>}
     {notices.length > 0 && <details open><summary>Qué cambia en PowerPoint</summary><ul>{notices.map(n => <li key={n}>{n}</li>)}</ul></details>}
     <button className="salida" onClick={() => setPrint(true)}><Printer size={24} /><span><b>PDF</b>Se abre el diálogo de impresión: elige «Guardar como PDF»</span></button>
-    <button className="salida" onClick={() => { download(new Blob([JSON.stringify(doc)], { type: 'application/json' }), file(doc) + '.bastidor.json'); toast('Copia descargada') }}><FileDown size={24} /><span><b>Copia del proyecto</b>Para seguir editando en otro dispositivo</span></button>
+    <button className="salida" onClick={() => { download(new Blob([JSON.stringify(doc)], { type: 'application/json' }), file(doc) + '.atril.json'); toast('Copia descargada') }}><FileDown size={24} /><span><b>Copia del proyecto</b>Para seguir editando en otro dispositivo</span></button>
   </div></dialog>{print && createPortal(<div className="imprime">{doc.slides.map(s => <div key={s.id}><SlideView slide={s} theme={doc.theme} /></div>)}</div>, document.body)}</>
 }

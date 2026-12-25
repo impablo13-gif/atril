@@ -3,6 +3,7 @@ import { uid } from './model.ts'
 import type { Doc } from './model.ts'
 
 const db = new Promise<IDBDatabase>((ok, ko) => {
+  // Nombre interno anterior: cambiarlo ocultaría los proyectos ya guardados
   const q = indexedDB.open('bastidor', 1)
   q.onupgradeneeded = () => q.result.createObjectStore('docs', { keyPath: 'id' })
   q.onsuccess = () => ok(q.result); q.onerror = () => ko(q.error)

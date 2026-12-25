@@ -1,4 +1,4 @@
-# Bastidor
+# Atril
 
 Estudio de presentaciones que funciona en el navegador, en ordenador y en móvil. Describe un encargo o sube un guion, edita cada objeto y exporta a PowerPoint editable, PDF o copia del proyecto.
 
@@ -13,7 +13,7 @@ No tiene servidor, cuentas ni IA: el borrador se monta con reglas locales y todo
     npm test         # núcleo: datos, composiciones, temas, guion, PPTX
     npm run e2e      # recorrido en escritorio y móvil (necesita Chrome y un build previo)
 
-En Windows también sirve `Abrir Bastidor.cmd`. `tests/muestra.ts`, `tests/powerpoint.ps1` y `tests/capturas.mjs` comparan la app con PowerPoint.
+En Windows también sirve `Abrir Atril.cmd`. `tests/muestra.ts`, `tests/powerpoint.ps1` y `tests/capturas.mjs` comparan la app con PowerPoint.
 
 ## Formato del guion
 

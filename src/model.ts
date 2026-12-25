@@ -111,7 +111,7 @@ export const isColor = (c: unknown) => typeof c === 'string' && (/^#[0-9a-f]{6}$
 /** Valida una copia importada; lanza un error legible si no sirve. */
 export function readDoc(raw: string): Doc {
   let d: any
-  try { d = JSON.parse(raw) } catch { throw new Error('El archivo no es una copia de Bastidor: no se puede leer.') }
+  try { d = JSON.parse(raw) } catch { throw new Error('El archivo no es una copia de Atril: no se puede leer.') }
   const num = (n: unknown) => typeof n === 'number' && isFinite(n)
   const objOk = (o: any) => o && [o.x, o.y, o.w, o.h].every(num) && (
     o.type === 'text' ? typeof o.text === 'string' && num(o.size) && isColor(o.color) :
